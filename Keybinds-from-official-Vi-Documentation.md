@@ -208,11 +208,12 @@ mentioned in a footnote.
             <td width="6%" nowrap="nowrap"><b>B</b></td>
             <td valign="bottom">Backs up a word, where words are composed of non-blank sequences, placing the cursor at
                 the beginning of the word. A count repeats the effect (2.4). </td>
-            <td>✅</td>
+            <td></td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>C</b></td>
             <td valign="bottom">Changes the rest of the text on the current line; a synonym for <b>c$</b>. </td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>D</b></td>
