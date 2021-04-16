@@ -39,7 +39,7 @@ mentioned in a footnote.
                 named buffer specification. There are named buffers <b>1-9</b>used for saving deleted text and named
                 buffers <b>a-z</b>into which the user can place text (4.3, 6.3)
             </td>
-            <td>❎</td>
+            <td>❌</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>#</b></td>
@@ -48,7 +48,7 @@ mentioned in a footnote.
                 the last character typed in input mode, and must be preceded with a <b>\</b>to insert it, since it
                 normally backs over the last input character.
             </td>
-            <td>❎</td>
+            <td>❌</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>$</b></td>
@@ -56,7 +56,7 @@ mentioned in a footnote.
                 each line will be shown by printing a <b>$</b>after the end of the displayed text in the line. Given a
                 count, advances to the count'th following end of line; thus <b>2$</b>advances to the end of the
                 following line. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>%</b></td>
@@ -97,7 +97,7 @@ mentioned in a footnote.
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>*</b></td>
             <td valign="bottom">Unused. (Vi-Delphi: used for search forward word at cursor) </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>+</b></td>
@@ -153,7 +153,7 @@ mentioned in a footnote.
             <td width="6%" nowrap="nowrap"><b>0</b></td>
             <td valign="bottom">Moves to the first character on the current line. Also used, in forming numbers, after
                 an initial <b>1</b>-<b>9</b>. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>1-9</b></td>
@@ -202,13 +202,13 @@ mentioned in a footnote.
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>A</b></td>
             <td valign="bottom">Appends at the end of line, a synonym for <b>$a</b>(7.2). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>B</b></td>
             <td valign="bottom">Backs up a word, where words are composed of non-blank sequences, placing the cursor at
                 the beginning of the word. A count repeats the effect (2.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>C</b></td>
@@ -217,13 +217,13 @@ mentioned in a footnote.
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>D</b></td>
             <td valign="bottom">Deletes the rest of the text on the current line; a synonym for <b>d$</b>. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>E</b></td>
             <td valign="bottom">Moves forward to the end of a word, defined as blanks and non-blanks, like <b>B</b>and
                 <b>W</b>. A count repeats the effect. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>F</b></td>
@@ -235,7 +235,7 @@ mentioned in a footnote.
             <td valign="bottom">Goes to the line number given as preceding argument, or the end of the file if no
                 preceding count is given. The screen is redrawn with the new current line in the center if necessary
                 (7.2). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>H</b></td>
@@ -243,19 +243,19 @@ mentioned in a footnote.
                 then the cursor is moved to the count'th line on the screen. In any case the cursor is moved to the
                 first non-white character on the line. If used as the target of an operator, full lines are affected
                 (2.3, 3.2). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>I</b></td>
             <td valign="bottom">Inserts at the beginning of a line; a synonym for <b>^i</b>. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>J</b></td>
             <td valign="bottom">Joins together lines, supplying appropriate white space: one space between words, two
                 spaces after a <b>.</b>, and no spaces at all if the first character of the joined on line is <b>)</b>.
                 A count causes that many lines to be joined rather than the default two (6.5, 7.1f). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>K</b></td>
@@ -266,26 +266,26 @@ mentioned in a footnote.
             <td valign="bottom">Moves the cursor to the first non-white character of the last line on the screen. With a
                 count, to the first non-white of the count'th line from the bottom. Operators affect whole lines when
                 used with <b>L</b>(2.3). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>M</b></td>
             <td valign="bottom">Moves the cursor to the middle line on the screen, at the first non-white position on
                 the line (2.3). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>N</b></td>
             <td valign="bottom">Scans for the next match of the last pattern given to <b>/</b>or <b>?</b>, but in the
                 reverse direction; this is the reverse of <b>n</b>. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>O</b></td>
             <td valign="bottom">Opens a new line above the current line and inputs text there up to an <font size="-1">
                     ESC</font>. A count can be used on dumb terminals to specify a number of lines to be opened; this is
                 generally obsolete, as the <i>slowopen</i>option works better (3.1). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>P</b></td>
@@ -294,7 +294,7 @@ mentioned in a footnote.
                 characters before and at the cursor. May be preceded by a named buffer specification <b>"</b><i>x</i>to
                 retrieve the contents of the buffer; buffers <b>1</b>-<b>9</b>contain deleted material, buffers
                 <b>a</b>-<b>z</b>are available for general use (6.3). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>Q</b></td>
@@ -312,7 +312,7 @@ mentioned in a footnote.
             <td valign="bottom">Changes whole lines, a synonym for <b>cc</b>. A count substitutes for that many lines.
                 The lines are saved in the numeric buffers, and erased on the screen before the substitution begins.
             </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>T</b></td>
@@ -332,20 +332,20 @@ mentioned in a footnote.
             <td width="6%" nowrap="nowrap"><b>W</b></td>
             <td valign="bottom">Moves forward to the beginning of a word in the current line, where words are defined as
                 sequences of blank/non-blank characters. A count repeats the effect (2.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>X</b></td>
             <td valign="bottom">Deletes the character before the cursor. A count repeats the effect, but only characters
                 on the current line are deleted. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>Y</b></td>
             <td valign="bottom">Yanks a copy of the current line into the unnamed buffer, to be put back by a later
                 <b>p</b>or <b>P</b>; a very useful synonym for <b>yy</b>. A count yanks that many lines. May be preceded
                 by a buffer name to put lines in that buffer (7.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>ZZ</b></td>
@@ -394,13 +394,13 @@ mentioned in a footnote.
                 multiple lines by using <font size="-1">RETURN</font>within the insert. A count causes the inserted text
                 to be replicated, but only if the inserted text is all on one line. The insertion terminates with an
                 <font size="-1">ESC</font>(3.1, 7.2). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>b</b></td>
             <td valign="bottom">Backs up to the beginning of a word in the current line. A word is a sequence of
                 alphanumerics, or a sequence of special characters. A count repeats the effect (2.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>c</b></td>
@@ -409,20 +409,20 @@ mentioned in a footnote.
                 is changed away is saved in the numeric named buffers. If only part of the current line is affected,
                 then the last character to be changed away is marked with a <b>$</b>. A count causes that many objects
                 to be affected, thus both <b>3c)</b>and <b>c3)</b>change the following three sentences (7.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>d</b></td>
             <td valign="bottom">An operator which deletes the following object. If more than part of a line is affected,
                 the text is saved in the numeric buffers. A count causes that many objects to be affected; thus
                 <b>3dw</b>is the same as <b>d3w</b>(3.3, 3.4, 4.1, 7.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>e</b></td>
             <td valign="bottom">Advances to the end of the next word, defined as for <b>b</b>and <b>w</b>. A count
                 repeats the effect (2.4, 3.1). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>f</b></td>
@@ -440,30 +440,30 @@ mentioned in a footnote.
             <td valign="bottom"><b>Left arrow .</b>Moves the cursor one character to the left. Like the other arrow
                 keys, either <b>h</b>, the <b>left arrow</b>key, or one of the synonyms (<b>^H</b>) has the same effect.
                 A count repeats the effect (3.1, 7.5). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>i</b></td>
             <td valign="bottom">Inserts text before the cursor, otherwise like <b>a</b>(7.2). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>j</b></td>
             <td valign="bottom"><b>Down arrow .</b>Moves the cursor one line down in the same column. If the position
                 does not exist, <i>vi</i>comes as close as possible to the same column. Synonyms include
                 <b>^J</b>(linefeed) and <b>^N .</b></td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>k</b></td>
             <td valign="bottom"><b>Up arrow .</b>Moves the cursor one line up. <b>^P</b>is a synonym. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>l</b></td>
             <td valign="bottom"><b>Right arrow .</b>Moves the cursor one character to the right. <font size="-1">SPACE
                 </font>is a synonym. </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>m</b></td>
@@ -474,17 +474,17 @@ mentioned in a footnote.
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>n</b></td>
             <td valign="bottom">Repeats the last <b>/</b>or <b>?</b>scanning commands (2.2). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>o</b></td>
             <td valign="bottom">Opens new lines below the current line; otherwise like <b>O</b>(3.1). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>p</b></td>
             <td valign="bottom">Puts text after/below the cursor; otherwise like <b>P</b>(6.3). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>q</b></td>
@@ -503,7 +503,7 @@ mentioned in a footnote.
             <td valign="bottom">Changes the single character under the cursor to the text which follows up to an <font
                     size="-1">ESC</font>; given a count, that many characters from the current line are changed. The
                 last character to be changed is marked with <b>$</b>as in <b>c</b>(3.2). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>t</b></td>
@@ -517,7 +517,7 @@ mentioned in a footnote.
             <td valign="bottom">Undoes the last change made to the current buffer. If repeated, will alternate between
                 these two states, thus is its own inverse. When used after an insert which inserted text on more than
                 one line, the lines are saved in the numeric named buffers (3.5). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>v</b></td>
@@ -526,20 +526,20 @@ mentioned in a footnote.
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>w</b></td>
             <td valign="bottom">Advances to the beginning of the next word, as defined by <b>b</b>(2.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>x</b></td>
             <td valign="bottom">Deletes the single character under the cursor. With a count deletes deletes that many
                 characters forward from the cursor position, but only on the current line (6.5). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>y</b></td>
             <td valign="bottom">An operator, yanks the following object into the unnamed temporary buffer. If preceded
                 by a named buffer specification, <b>"</b><i>x</i>, the text is placed in that buffer also. Text can be
                 recovered by a later <b>p</b>or <b>P</b>(7.4). </td>
-            <td>☑</td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>z</b></td>
@@ -582,7 +582,7 @@ mentioned in a footnote.
             <td width="6%">&nbsp;</td>
             <td>Interrupts the editor, returning it to command accepting state (1.6, 7.5). </td>
         </tr>
-<tr valign="top">
+        <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>^@</b></td>
             <td valign="bottom"># ### Not a command character. If typed as the first character of an insertion it is
                 replaced with the last text inserted, and the insert terminates. Only 128 characters are saved from the
