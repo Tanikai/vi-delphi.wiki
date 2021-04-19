@@ -24,6 +24,7 @@ mentioned in a footnote.
                 <font size="-1">SPACE</font><b></b>
             </td>
             <td valign="bottom">Same as <b>right arrow</b>(see <b>l</b>). </td>
+            <td>✅</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>!</b></td>
@@ -36,7 +37,7 @@ mentioned in a footnote.
                 <font size="-1">CR</font>, given at the beginning of a function, will run the text of the function
                 through the <font size="-1">LISP</font>grinder (6.7, 7.3). To read a file or the output of a command
                 into the buffer <b>:r</b>(7.3) can be used. To simply execute a command, <b>:!</b>(7.3). Precedes a
-                named buffer specification. There are named buffers <b>1-9</b>used for saving deleted text and named
+                named buffer specification. There are named buffers <b>1-9</b> used for saving deleted text and named
                 buffers <b>a-z</b>into which the user can place text (4.3, 6.3)
             </td>
             <td>❌</td>
@@ -45,14 +46,14 @@ mentioned in a footnote.
             <td width="6%" nowrap="nowrap"><b>#</b></td>
             <td valign="bottom">The macro character which, when followed by a number, will substitute for a function key
                 on terminals without function keys (6.9). In input mode, if this is the erase character, it will delete
-                the last character typed in input mode, and must be preceded with a <b>\</b>to insert it, since it
+                the last character typed in input mode, and must be preceded with a <b>\</b> to insert it, since it
                 normally backs over the last input character.
             </td>
             <td>❌</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>$</b></td>
-            <td valign="bottom">Moves to the end of the current line. If the <b>list</b>option is set, then the end of
+            <td valign="bottom">Moves to the end of the current line. If the <b>list</b> option is set, then the end of
                 each line will be shown by printing a <b>$</b>after the end of the displayed text in the line. Given a
                 count, advances to the count'th following end of line; thus <b>2$</b>advances to the end of the
                 following line. </td>
@@ -92,7 +93,8 @@ mentioned in a footnote.
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>)</b></td>
             <td valign="bottom">Advances to the beginning of a sentence. A count repeats the effect. See <b>(</b>above
-                for the definition of a sentence (4.2, 6.8). </td>
+                for the definition of a sentence (4.2, 6.8).
+            </td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>*</b></td>
