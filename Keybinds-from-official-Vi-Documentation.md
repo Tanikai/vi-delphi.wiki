@@ -1,5 +1,7 @@
-<h1>Vi Keybinds from official docs</h1>
-<h2>DESCRIPTION</h2>
+# Vi Keybinds from official docs
+
+## DESCRIPTION
+
 The following gives the uses the editor makes of each character. The
 characters are presented in their order in the ASCII character set: Control
 characters come first, then most special characters, then the digits, upper
@@ -9,7 +11,8 @@ as a command, then only this is discussed. Section numbers in parentheses
 indicate where the character is discussed in ''An Introduction to Display
 Editing with Vi''; a 'f' after the section number means that the character is
 mentioned in a footnote.
-<h2>Keybinds</h2>
+
+## Keybinds
 <table>
     <thead>
         <tr>
@@ -148,7 +151,7 @@ mentioned in a footnote.
                 <b>^</b>at the beginning of the pattern forces the match to occur at the beginning of a line only; this
                 speeds the search. A <b>$</b>at the end of the pattern forces the match to occur at the end of a line
                 only. More extended pattern matching is available, see section 7.4; unless <b>nomagic</b>ist set in the
-                <i>.exrc</i>file the user will have to preceed the characters <b>. [ *</b>and <b>~</b>in the search
+                <i>.exrc</i> file the user will have to preceed the characters <b>. [ *</b>and <b>~</b>in the search
                 pattern with a <b>\</b>to get them to work as one would naively expect (1.6, 2.2, 6.1, 7.2, 7.4). </td>
         </tr>
         <tr valign="top">
@@ -160,6 +163,8 @@ mentioned in a footnote.
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>1-9</b></td>
             <td valign="bottom">Used to form numeric arguments to commands (2.3, 7.2). </td>
+            <td>✅</td>
+        </tr>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>:</b></td>
@@ -168,6 +173,7 @@ mentioned in a footnote.
                 command then executed. The user can return to where he was by hitting <font size="-1">DEL</font>or <font
                     size="-1">RUB</font>if he hit <b>:</b>accidentally (see <i>ex</i>(1) and primarily 6.2 and 7.3).
             </td>
+            <td>❌</td>
         </tr>
         <tr valign="top">
             <td width="6%" nowrap="nowrap"><b>;</b></td>
@@ -785,7 +791,8 @@ mentioned in a footnote.
     </tbody>
 </table>
 </p>
-<h3>AUTHOR</h3></a>
+
+## AUTHOR
 <blockquote>William Joy. <p>Mark Horton added macros to <i>visual</i>mode and was maintaining version 3. </p>
     <p>This version incorporates changes by Gunnar Ritter. </p>
 </blockquote>
